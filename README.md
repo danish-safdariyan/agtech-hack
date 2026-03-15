@@ -60,7 +60,12 @@ At the repository level, the core focus is on **audio feature extraction and mod
 ## Pitch & Demo
 
 - **Pitch deck:** `bugkaraoke_pitch.pdf` (updated slides from the Cornell Digital Ag Hackathon 2026).  
-- **Live demo recording:** `demo.mp4` showing end-to-end detection and explanation of the ROI and sustainability story.
+- **Live demo recording:** embedded below and available as `demo.mp4` in the repo.
+
+<video src="demo.mp4" controls width="640">
+  Your browser does not support the video tag. You can download the demo from
+  <a href="demo.mp4">demo.mp4</a>.
+</video>
 
 These assets are useful for recruiters and reviewers who want a quick, visual understanding of the product vision, technical approach, and business case.
 
