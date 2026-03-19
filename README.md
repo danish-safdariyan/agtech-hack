@@ -62,7 +62,7 @@ At the repository level, the core focus is on **audio feature extraction and mod
 - **Pitch deck (PDF):** [`bugkaraoke_pitch.pdf`](bugkaraoke_pitch.pdf) — updated slides from the Cornell Digital Ag Hackathon 2026.  
 - **Live demo (video):** [`demo.mp4`](demo.mp4) — short end-to-end demo of the prototype and ROI/sustainability story.
 
-These assets are useful for recruiters and reviewers who want a quick, visual understanding of the product vision, technical approach, and business case.
+Use these assets to quickly review the problem framing, the prototype behavior, and the ROI/sustainability motivation.
 
 ---
 
@@ -162,14 +162,6 @@ At smaller scale assumptions (e.g., 10 low-cost microphones per acre at \$16 eac
   - Implements the signal processing pipeline from raw audio to embeddings.  
   - Supports both **mel spectrogram** and **MFCC**-based feature extraction, with parameters matched to the Kaggle training environment.  
 
-**Documentation & background:**
-
-- `PROJECT.md`  
-  - High-level system description: problem, solution, architecture, incentive design, and impact.  
-
-- `README_PEST_MODEL.md`  
-  - Practical instructions for **setting up the environment** and using the model and inference scripts.  
-
 - `bugkaraoke_pitch.pdf`  
   - Updated hackathon pitch deck summarizing context, problem, solution, ROI, and scalability.  
 
@@ -179,26 +171,6 @@ At smaller scale assumptions (e.g., 10 low-cost microphones per acre at \$16 eac
 Together, these files capture both the **research framing** (problem, solution, economics) and the **engineering implementation** (data pipeline, model inference).
 
 ---
-
-## Why This Project Is Interesting for Hiring Managers
-
-**Technical depth:**
-
-- **End-to-end ML pipeline**: data ingestion, feature engineering, model integration, and production-oriented inference scripts.  
-- **Audio / time-series domain expertise**: mel spectrograms, MFCCs, and model–feature alignment.  
-- Careful attention to **shape, scaling, and deployment constraints** (e.g., 1024‑d standardization, batch vs single inference).
-
-**Product & domain thinking:**
-
-- Clear mapping from **technical signals → economic decisions → ROI**.  
-- Integration of **agronomic, economic, and policy literature** to justify thresholds, frequencies, and deployment strategies.  
-- Explicit design for **incentive alignment** between farmers, governments, insurers, and supply chains.
-
-**Hackathon execution:**
-
-- Delivered a working prototype, cost model, and pitch deck in a constrained timeframe.  
-- Recognized with **Most Innovative Idea** at the Cornell University Digital Ag Hackathon 2026, signaling creativity, execution, and cross-disciplinary collaboration.
-
 ---
 
 ## Future Directions
@@ -233,6 +205,3 @@ python predict_from_audio.py path/to/recording.wav --mfcc
 ```
 
 ---
-
-If you want, you can also re-use text from this README directly in your resume or personal site to highlight the project, the award, and your specific role.
-
